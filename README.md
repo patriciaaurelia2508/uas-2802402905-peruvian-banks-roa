@@ -25,7 +25,7 @@ Sektor perbankan Peru memegang peranan sentral dalam perekonomian dan sangat ter
 ## 4. Tautan Hasil Analisis & Dashboard
 * **Laporan Lengkap:** [Report/Report_2802402905_Patricia.docx](Report/Report_2802402905_Patricia.docx)
 * **Jupyter Notebook (Kode Analisis):** [Notebook/2802402905_analysis.ipynb](Notebook/2802402905_analysis.ipynb)
-* **Dashboard & Visualisasi:** [Folder dashboard](screenshots/) (Atau silakan buka file `dashboard/dashboard.html` jika ada)
+* **Dashboard & Visualisasi:** [Folder dashboard](dashboard/) (Atau silakan buka file `dashboard/dashboard.html` jika ada)
 * **Data Olahan (Processed Data):** [Folder Data/processed](Data/processed/)
 
 ---
